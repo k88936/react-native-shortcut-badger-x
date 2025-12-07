@@ -1,0 +1,41 @@
+{
+  "name": "react-native-shortcut-badger-x",
+  "version": "1.0.0",
+  "description": "Lightweight cross-platform badge API for React Native using ShortcutBadgerX (Android) and native badge support (iOS)",
+  "main": "build/index.js",
+  "react-native": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "clean": "rimraf build",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "badge",
+    "app-icon",
+    "shortcutbadger",
+    "android",
+    "ios",
+    "web"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github/k88936/react-native-shortcut-badger-x"
+  },
+  "author": "k88936",
+  "license": "MIT",
+  "homepage": "https://github/k88936/react-native-shortcut-badger-x",
+  "dependencies": {
+    "badgin": "^1.1.5"
+  },
+  "devDependencies": {
+    "rimraf": "^6.0.1",
+    "typescript": "^5.6.3"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}

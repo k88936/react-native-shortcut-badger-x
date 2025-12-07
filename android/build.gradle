@@ -1,0 +1,39 @@
+plugins {
+  id 'com.android.library'
+  id 'org.jetbrains.kotlin.android'
+}
+
+group = 'top.k88936'
+version = '1.0.0'
+
+android {
+  namespace "top.k88936.shortcutbadgerx"
+  defaultConfig {
+    versionCode 1
+    versionName '1.0.0'
+    testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+  }
+  compileSdk = 36
+
+  buildFeatures {
+    buildConfig true
+  }
+  testOptions {
+    unitTests.all { test ->
+      testLogging {
+        outputs.upToDateWhen { false }
+        events "passed", "failed", "skipped", "standardError"
+        showCauses true
+        showExceptions true
+        showStandardStreams true
+      }
+    }
+  }
+}
+
+dependencies {
+  compileOnly 'com.facebook.react:react-android'
+  implementation 'androidx.core:core:1.13.1'
+  implementation 'com.github.rlgo:ShortcutBadgerX:1.2.1'
+
+}
