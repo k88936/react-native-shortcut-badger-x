@@ -20,3 +20,8 @@ await setBadgeCountAsync(5);
 // Clear
 await setBadgeCountAsync(0);
 ```
+
+## Refer
+[ShortcutBadger](https://github.com/leolin310148/ShortcutBadger)  
+[ShortcutBadgerX](https://github.com/rlgo/ShortcutBadgerX)  
+[expo-notifications](https://www.npmjs.com/package/expo-notifications)  
